@@ -1,70 +1,77 @@
-Welcome to the Portfolio Wiki!
+# 👋 Scott Gresack
 
-Scott Gresack
+**Martech Implementation Leader | Adobe Experience Platform Architect | Data Governance Strategist**
 
-Email: [gresack.scott@gmail.com](mailto:gresack.scott@gmail.com)
-LinkedIn: [linkedin.com/in/scottgresack](https://linkedin.com/in/scottgresack)
-Phone: 908-420-8125
+📧 **Email:** [gresack.scott@gmail.com](mailto:gresack.scott@gmail.com)  
+🔗 **LinkedIn:** [linkedin.com/in/scottgresack](https://linkedin.com/in/scottgresack)  
+🌐 **Portfolio:** [scott-gresack.github.io/portfolio](https://scott-gresack.github.io/portfolio)  
+📞 **Phone:** ‪(440) 390-3237‬
 
-Professional Summary
+---
 
-Martech Engineer with expertise in Adobe Launch, Adobe Event Forwarding, Tealium iQ, and advanced data collection strategies. Proficient in scaling enterprise data solutions, architecting scalable frameworks, and integrating Customer Data Platforms (CDPs) with data warehouses. Skilled in Adobe Experience Platform, Google Tag Manager, Firebase SDKs, and Customer Journey Analytics.
+## 🚀 About Me
 
-Adept at leading cross-functional teams, mentoring professionals, and fostering data-driven decision-making within organizations. Proficient in front-end web development, APIs, and mobile SDKs, with experience in Swift and Kotlin. Demonstrated success in delivering HIPAA-compliant, personalized user experiences and ensuring strict adherence to data governance standards.
+I design, build, and govern next-generation digital data ecosystems.
 
-Professional Experience
+As a Martech and Data Governance leader, I architect and operationalize enterprise-scale data collection strategies across web and mobile. I specialize in Adobe Experience Platform (AEP), Tealium iQ, Google Tag Manager, Customer Journey Analytics, and scalable tagging frameworks for identity resolution, personalization, and privacy compliance.
 
-Manager, Data Collection and Tagging Implementation
+**My superpower:** translating complex analytics and tagging requirements into elegant, actionable, and compliant data flows—fueling business growth and customer trust.
 
-CVS Health | Remote | Apr 2023 – Present
-	•	Led migration of web and mobile apps to Adobe Web and Mobile SDKs, enhancing data collection and user engagement.
-	•	Spearheaded app measurement transition to Adobe Experience Platform (AEP), leveraging Adobe Web SDK, Mobile SDK, Data Prep, and XDM schema.
-	•	Directed migration from legacy Adobe Mobile libraries (ACP) to Adobe Experience Edge, ensuring compliance with Apple’s App Tracking Transparency (ATT).
-	•	Designed scalable data solutions integrating CDPs and data warehouses, improving operational efficiency.
-	•	Enabled cross-device sharing of customer data, enhancing journey analysis and engagement.
-	•	Delivered training programs on Adobe Launch, Tealium iQ, and Adobe Assurance, empowering teams.
-	•	Mentored teams on data democratization, fostering actionable insights and stakeholder empowerment.
-	•	Implemented client-side pixels for advertising platforms, optimizing campaign targeting.
-	•	Addressed challenges in Adobe Launch, Tealium iQ, JavaScript, and APIs, ensuring reliable analytics systems.
-	•	Established validation best practices, delivering high-quality data for critical decisions.
-	•	Integrated Firebase SDKs for iOS, including Analytics and Remote Config, to enhance mobile app functionality and tracking.
-	•	Ensured HIPAA compliance and presented demos to diverse audiences, fostering collaboration.
+---
 
-Analytics Implementation Consultant II
+## 💼 Professional Experience
 
-BlastX | Aug 2020 – Apr 2023
-	•	Provided analytics implementation support for large healthcare government clients.
-	•	Led migration from GAU to GA4 via GTM for childcare clients, improving data tracking.
-	•	Leveraged Adobe Web SDK, AEP, Data Prep, and XDM schema for transitions to Adobe via Tealium iQ.
-	•	Collaborated with stakeholders to achieve business objectives, ensuring PII and HIPAA compliance.
-	•	Integrated client-side advertising pixels for platforms like Google Ads, Facebook, Snapchat, and TikTok.
-	•	Streamlined processes for multi-organization data collection and management.
+**CVS Health** — *Manager, Data Collection & Tagging*  
+- Directed migration of CVS Health’s digital assets to Adobe Web SDK and Mobile SDK, enabling precision data collection and scalable, real-time personalization.
+- Designed advanced SQL validation and profile stitching within Adobe Experience Platform, guaranteeing field-level integrity and seamless cross-channel identity management.
+- Engineered QA and validation frameworks for datastreams and events, reducing manual effort and accelerating deployment cycles across web and mobile.
+- Authored internal documentation and technical enablement guides for Adobe SDKs, Launch, and Tealium iQ—empowering faster onboarding and knowledge transfer.
+- Proactively resolved integration roadblocks in Tealium, Launch, and custom JavaScript, boosting site performance and analytics fidelity.
+- Leveraged AEP Data Prep and Adobe Assurance for real-time debugging, data enrichment, and compliant profile orchestration.
 
-Analytics Implementation Engineer
+**BlastX** — *Analytics Implementation Consultant II*  
+- Led migrations from Google Analytics to Adobe Analytics using Tealium iQ and GTM for enterprise healthcare and public sector clients.
+- Architected consent-compliant, XDM-based data layers for HIPAA-regulated clients, integrating RTCDP for audience activation.
+- Delivered segmentation, audience building, and cross-channel campaign optimization strategies for Fortune 500 brands.
 
-Search Discovery | Jan 2020 – Jul 2020
-	•	Designed client-side analytics implementations using Adobe and Google Marketing Clouds.
-	•	Developed custom apps within Domo using Node.js and Vue.js.
-	•	Completed rigorous training in analytics development best practices.
+**Search Discovery** — *Analytics Implementation Engineer*  
+- Built analytics data pipelines for Adobe and Google Marketing Cloud clients.
+- Developed Domo reporting apps and participated in a full-stack analytics engineering bootcamp.
 
-Technical Skills
-	•	Programming Languages: HTML5, CSS3, JavaScript, SQL, Node.js, C#, Swift, Kotlin, MongoDB
-	•	Frameworks & Libraries: Express.js, React.js, Vue.js, .NET, Bootstrap, jQuery, MySQL
-	•	Analytics Tools: Adobe Launch, Adobe Analytics, Adobe Web SDK, Tealium iQ, GTM, Firebase SDKs (iOS), Customer Journey Analytics (CJA), Google Analytics (GAU/GA4)
-	•	Collaboration Tools: JIRA, Trello, Basecamp
-	•	Other Skills: Data Governance, Data Layer Design, Mobile SDK Integration (Adobe Edge, AEP Mobile SDK, Firebase SDKs), CDPs, XDM Schemas
+---
 
-Education and Certifications
+## 🛠️ Core Skills
 
-Master’s in Talmudic Law
+- **Platforms:** Adobe Experience Platform (AEP), Adobe Launch, Adobe Analytics, Tealium iQ, Google Tag Manager, GA4, CJA, AJO, Server-side Tagging
+- **SDKs:** Adobe Web SDK (Alloy.js), Adobe Mobile SDK (iOS/Android), Firebase, AppMeasurement
+- **Languages:** JavaScript, Swift, Kotlin, SQL, HTML, CSS
+- **Data & Identity:** Real-Time CDP, XDM event/identity schemas, Dataprep, Identity Stitching, Privacy/Consent Management
+- **Tools:** Adobe Assurance, Charles Proxy, Omnibug, Microsoft Clarity, OneTrust, Meta Pixel
 
-Telshe Rabbinical College | Cleveland, OH | 2010 – 2017
+---
 
-Cleveland Codes: Coding Bootcamp
-	•	Trained in ASP.NET, C#, SQL, HTML5, CSS3, Bootstrap, JavaScript, and relational databases
+## 🎓 Certifications & Education
 
-Certifications:
-	•	Google Analytics IQ Certified (GAU/GA4)
-	•	Tealium iQ Certified – Basic & Advanced
-	•	MTA: Database Fundamentals
-	•	MTA: Programming Using HTML, CSS, and JavaScript
+- **Tealium iQ – Certified** (Basic & Advanced)
+- **Google Analytics IQ – Certified** (GAU & GA4)
+- **Coding Bootcamp:** Cleveland Codes (C#, .NET, SQL, JavaScript)
+- **MTA Certifications:** HTML/CSS, JavaScript, Database Fundamentals
+- **Master’s in Talmudic Law** — Telshe Rabbinical College
+
+---
+
+## 📂 Featured Projects
+
+- [Adobe Web SDK Debug Monitor (CodePen)](https://codepen.io/)  
+- [Live Portfolio](https://scott-gresack.github.io/portfolio)
+
+---
+
+## 🤝 Let’s Connect
+
+Open to consulting, speaking, or collaborating on Martech, CDP architecture, analytics, or data governance.  
+*Reach out to transform your data and digital experience.*
+
+---
+
+© 2025 Scott Gresack
